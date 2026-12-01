@@ -1,4 +1,5 @@
 """
+Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás · Angie Paola González López & Juan José villa B.
 Asistente de Docker: app web para aprender contenedores con ayuda de Gemini.
 
 Pestañas: Inicio, Generar, Revisar, Diagnosticar y Preguntar.
